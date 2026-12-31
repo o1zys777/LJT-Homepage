@@ -31,7 +31,8 @@ I am a first-year PhD candidate at the **HKUST NLP Group**, in the **Ph.D. in Co
   Advisor: Professor Junxian He
 
 - **B.Eng.** (2020–2024) — Shanghai Jiao Tong University (SJTU)  
-  Awarded Zhiyuan Honor Scholarship
+  Awarded Zhiyuan Honor Scholarship  
+  Supervisor during undergraduate studies: Professor Junxian He
 
 ## Research Experience
 
